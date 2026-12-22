@@ -89,13 +89,63 @@ section h3 {
 }
 
 .participants ul {
-  padding-left: 20px;
+  padding-left: 0;
+  list-style: none;
   color: #4b5563;
 }
 
 .participants li {
   padding: 2px 0;
+}
+
+.participant-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.participant-name {
+  min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.remove-participant-button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border: 1px solid #f1c7c7;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #b42318;
+}
+
+.remove-participant-button:hover:not(:disabled) {
+  background-color: #fff0f0;
+}
+
+.remove-participant-button:focus-visible {
+  outline: 2px solid #3949ab;
+  outline-offset: 2px;
+}
+
+.remove-participant-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.remove-participant-button svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
 }
 
 .participants .participants-empty {
